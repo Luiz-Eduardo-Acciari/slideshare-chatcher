@@ -1,4 +1,4 @@
-# slideshare-dl
+# slideshare-catcher
 
 > Download qualquer apresentação do SlideShare e salve como PDF — direto do terminal.
 
